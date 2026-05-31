@@ -7,6 +7,21 @@
 The imbalance (or long-tail) is the nature of many real-world data distributions, which often induces the undesirable bias of deep classification models toward frequent classes, resulting in poor performance for tail classes. In this paper, we propose a novel two-stage learning approach to mitigate such a majority-biased tendency while preserving valuable information within datasets. Specifically, the first stage proposes a new representation learning technique from the information theory perspective. This approach is theoretically equivalent to minimizing intra-class distance, yielding an effective and well-separated feature space. The second stage develops a novel undersampling strategy that selects mathematically informative instances, able to rectify majority-biased decision boundaries without compromising a model’s overall performance. As a result, our approach achieves state-of-the-art performance across various long-tailed benchmark datasets, validated via extensive experiments.
 
 
+## Citation
+
+If you find our paper useful in your research, we would greatly appreciate it if you could cite our work:
+
+```
+@inproceedings{fudong:neurips26:bns_ipdpp,
+  title={Long-Tailed Recognition via Information-Preservable Two-Stage Learning},
+  author={Lin, Fudong and Yuan, Xu},
+  journal={Neural Information Processing Systems (NeurIPS)},
+  volume={38},
+  pages={47035-47064},
+  year={2025}
+}
+```
+
 
 ## Requirements
 
